@@ -1,0 +1,55 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2pdg0hpy0qxw"]
+
+[ext_resource type="Script" uid="uid://do025r0fvy1x4" path="res://Scenes/minigame.gd" id="1_ij8rg"]
+
+[node name="Minigame" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ij8rg")
+
+[node name="BarBackground" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 90.0
+offset_right = 260.0
+offset_bottom = 106.0
+
+[node name="GoodZone" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 90.0
+offset_right = 175.0
+offset_bottom = 106.0
+color = Color(0.14218667, 0.7710187, 0.21609074, 1)
+
+[node name="Marker" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 90.0
+offset_right = 64.0
+offset_bottom = 106.0
+color = Color(0.7350533, 0, 0.3053841, 1)
+
+[node name="InstructionLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 58.0
+offset_right = 275.0
+offset_bottom = 81.0
+theme_override_font_sizes/font_size = 8
+text = "Press SPACE when the marker hits the green zone!"
+
+[node name="ProgressLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 115.0
+offset_right = 260.0
+offset_bottom = 138.0
+text = "Hits: 0/3"
+
+[node name="FoodIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 20.0
+offset_right = 172.0
+offset_bottom = 52.0

@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpppfrstjj771"]
+
+[ext_resource type="Script" uid="uid://brhjcgmhdyffk" path="res://Scenes/ending.gd" id="1_5jm55"]
+
+[node name="Ending" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_5jm55")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 180.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 112.0
+offset_top = 42.0
+offset_right = 212.0
+offset_bottom = 362.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 10
+text = "There's no timer that shows you the last day. So count every one of them like it might be."
+autowrap_mode = 2
+
+[node name="CreditsLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 21.0
+offset_top = 77.0
+offset_right = 526.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 9
+text = "Thanks for playin, this is my first game, made for GMTK Jam 2026!"
